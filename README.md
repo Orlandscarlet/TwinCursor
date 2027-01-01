@@ -4,13 +4,23 @@
 
 两位住在鼠标旁的 3D 桌面伙伴，一根冰晶法杖，一把乌木折扇。
 
-**[下载 V30 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v30/TwinCursor-V30-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v30)
+**[下载 V31 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v31/TwinCursor-V31-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v31)
 
-<img src="preview/Duet.gif" alt="双人同行 · 并肩传雪花、排队转弯和右下角守候" width="640">
+<img src="preview/Motion.gif" alt="V31 错步跟随、快速转弯和点击涟漪" width="640">
 
 </div>
 
+## V31 · 跟随与涟漪
+
+选「并肩」或「排队」，让鼠标慢慢加速。玉白会轻快地迈出第一步，霜儿稍晚跟上。转弯时两人各自调整速度，挤到一起会减速让位。试试快速画圈，再沿直线移开鼠标，看她们怎样抄近路追上来。
+
+在面板外按下左键、右键或中键，涟漪会停在点击的地方，约 1.36 秒后淡去。连续点几下可以留下多圈。在「设置」里关闭「互动特效」即可隐藏。
+
+控制面板的模型预览改为在后台单独绘制，只处理最新的预览请求，减少对桌面跟随的影响。
+
 ## V30 · 双人同行
+
+[看雪花接力和三种队形](preview/Duet.gif)
 
 打开「双人同行」标签。选「并肩」，玉白和霜儿分站鼠标两侧。选「排队」，左上角选中的角色带队，另一位沿着她的足迹追上来。想让其中一位歇一会儿，就选「守候」。
 
@@ -28,7 +38,7 @@
 
 ## 开始使用
 
-1. 下载 [TwinCursor-V30-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v30/TwinCursor-V30-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
+1. 下载 [TwinCursor-V31-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v31/TwinCursor-V31-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
 2. 退出旧版，双击 `Yubai.exe`。角色已内置，运行时无需联网。
 3. 在左上角切换玉白和霜儿。「模型管理」里可为玉白换瞳色，或给霜儿换上「雪铃」「初雪」两套衣装。
 4. 移出面板即可体验桌面跟随。最小化后仍会运行，单击系统托盘图标可找回面板，右键可以切换角色。关闭面板退出程序。
