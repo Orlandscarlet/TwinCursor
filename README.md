@@ -4,17 +4,27 @@
 
 两位住在鼠标旁的 3D 桌面伙伴，一根冰晶法杖，一把乌木折扇。
 
-**[下载 V32 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v32/TwinCursor-V32-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v32)
+**[下载 V33 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v33/TwinCursor-V33-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v33)
 
-<img src="preview/Frost.gif" alt="玉白的冰霜拖尾与霜儿的霜丝在鼠标处相接" width="640">
+<img src="preview/Free.gif" alt="玉白绕到前面探路，回头等霜儿，两人给文字让位" width="704">
 
 </div>
 
+## V33 · 自由同行与智能避让
+
+在「双人同行」里选 **自由同行**，把鼠标横向移过一段距离，再停下来。玉白会从旁边绕到前面探路，回头等霜儿，有时还会自己多逛几步。仔细看她抖动的耳尖，还有霜儿轻敲手心的折扇。
+
+打开 **智能避让**，可以分别设置文本光标让位、输入时淡化和全屏时隐藏。这三项默认开启。遇到系统工字形光标时，两人会给当前文字行让位。检测到系统插入点移动时，角色会暂时淡到原不透明度的 36%，可调整。使用自绘光标的编辑器可能无法触发。
+
+想在某些应用里专心工作，可以把对应的 .exe 文件加入「暂停名单」。切换到这些程序或全屏窗口时，桌宠会暂时隐藏，切出后恢复。手动暂停优先。
+
 ## V32 · 冰霜拖尾
+
+[看冰霜拖尾和霜丝配合](preview/Frost.gif)
 
 按住左键画一道弧线。玉白会站在原地横持法杖，鼠标身后铺开一条冰蓝光带。松开鼠标，光带先散去，几片雪花和冰晶还会再飘一会儿。
 
-在「双人同行」里选「并肩」或「排队」，霜儿会从扇尖牵出霜丝，与玉白的冰霜拖尾在鼠标处相接。单人或守候时，只有跟随鼠标的角色施展自己的特效。
+在「双人同行」里选「并肩」「排队」或「自由同行」，霜儿会从扇尖牵出霜丝，与玉白的冰霜拖尾在鼠标处相接。单人或守候时，只有跟随鼠标的角色施展自己的特效。
 
 选中玉白，打开「动作展示」里的「拖动施法」就能慢放预览。可在「设置」里关闭「互动特效」。
 
@@ -48,7 +58,7 @@
 
 ## 开始使用
 
-1. 下载 [TwinCursor-V32-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v32/TwinCursor-V32-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
+1. 下载 [TwinCursor-V33-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v33/TwinCursor-V33-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
 2. 退出旧版，双击 `Yubai.exe`。角色已内置，运行时无需联网。
 3. 在左上角切换玉白和霜儿。「模型管理」里可为玉白换瞳色，或给霜儿换上「雪铃」「初雪」两套衣装。
 4. 移出面板即可体验桌面跟随。最小化后仍会运行，单击系统托盘图标可找回面板，右键可以切换角色。关闭面板退出程序。
@@ -74,6 +84,8 @@
 ![霜儿的动作图鉴](preview/Shuanger-Poses.png)
 
 ## 设置与隐私
+
+- 智能避让使用系统光标形状、插入点位置和前台窗口大小。启用暂停名单后，在本机比对前台应用的可执行文件名。仅保存主动添加的程序名，同名应用也会生效。不会记录输入内容或应用使用历史。
 
 - 系统指针会保留。大小、不透明度、跟随速度、休息等待和特效都能在「设置」里调整。
 - 为实现互动，程序会在本机读取鼠标位置、按键、滚轮及系统音量变化。鼠标互动和音量反应可以单独关闭。
