@@ -4,13 +4,23 @@
 
 两位住在鼠标旁的 3D 桌面伙伴，一根冰晶法杖，一把乌木折扇。
 
-**[下载 V31 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v31/TwinCursor-V31-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v31)
+**[下载 V32 · Windows x64](https://github.com/Orlandscarlet/TwinCursor/releases/download/v32/TwinCursor-V32-Share.zip)**　·　[版本说明与校验值](https://github.com/Orlandscarlet/TwinCursor/releases/tag/v32)
 
-<img src="preview/Motion.gif" alt="V31 错步跟随、快速转弯和点击涟漪" width="640">
+<img src="preview/Frost.gif" alt="玉白的冰霜拖尾与霜儿的霜丝在鼠标处相接" width="640">
 
 </div>
 
+## V32 · 冰霜拖尾
+
+按住左键画一道弧线。玉白会站在原地横持法杖，鼠标身后铺开一条冰蓝光带。松开鼠标，光带先散去，几片雪花和冰晶还会再飘一会儿。
+
+在「双人同行」里选「并肩」或「排队」，霜儿会从扇尖牵出霜丝，与玉白的冰霜拖尾在鼠标处相接。单人或守候时，只有跟随鼠标的角色施展自己的特效。
+
+选中玉白，打开「动作展示」里的「拖动施法」就能慢放预览。可在「设置」里关闭「互动特效」。
+
 ## V31 · 跟随与涟漪
+
+[看错步跟随、转弯和点击涟漪](preview/Motion.gif)
 
 选「并肩」或「排队」，让鼠标慢慢加速。玉白会轻快地迈出第一步，霜儿稍晚跟上。转弯时两人各自调整速度，挤到一起会减速让位。试试快速画圈，再沿直线移开鼠标，看她们怎样抄近路追上来。
 
@@ -38,7 +48,7 @@
 
 ## 开始使用
 
-1. 下载 [TwinCursor-V31-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v31/TwinCursor-V31-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
+1. 下载 [TwinCursor-V32-Share.zip](https://github.com/Orlandscarlet/TwinCursor/releases/download/v32/TwinCursor-V32-Share.zip)，完整解压到一个新的可写文件夹。GitHub 的「Download ZIP」只包含本页介绍和预览图。
 2. 退出旧版，双击 `Yubai.exe`。角色已内置，运行时无需联网。
 3. 在左上角切换玉白和霜儿。「模型管理」里可为玉白换瞳色，或给霜儿换上「雪铃」「初雪」两套衣装。
 4. 移出面板即可体验桌面跟随。最小化后仍会运行，单击系统托盘图标可找回面板，右键可以切换角色。关闭面板退出程序。
@@ -49,7 +59,7 @@
 | --- | --- | --- |
 | 左键 / 右键 | 左右轻踩 | 轻叩折扇 / 开扇掩唇 |
 | 中键 | 跳跃 | 翻扇凝霜 |
-| 按住左键拖动 | 原地持杖施法 | 牵出一条冰蓝色霜丝 |
+| 按住左键拖动 | 持杖施法，沿鼠标轨迹留下冰霜 | 牵出一条冰蓝色霜丝 |
 | 上下滚动 | 旋转法杖 | 扇起飞雪、落下寒霜 |
 | 静置休息 | 唤雪、堆雪人 | 偷尝甜筒、摇扇、读书、赏梅 |
 
